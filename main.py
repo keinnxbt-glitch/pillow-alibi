@@ -1,4 +1,7 @@
-"""Write the pillow's one-line alibi to /output/entry.txt."""
+"""Write the pillow's one-line alibi to /output/entry.txt.
+
+The pillow's defense: it was honoring a contract, not holding anyone hostage.
+"""
 
 import os
 
